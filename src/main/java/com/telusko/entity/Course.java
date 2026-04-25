@@ -16,6 +16,9 @@ public class Course {
     private Integer duration;
     private Double fees;
 
+
+    //setters and getters
+
     public String getCourseName() {
         return courseName;
     }
@@ -56,6 +59,7 @@ public class Course {
         this.trainerName = trainerName;
     }
 
+    //constructors
     public Course() {
         super();
     }
@@ -68,6 +72,8 @@ public class Course {
         this.id = id;
         this.trainerName = trainerName;
     }
+
+    //tostring method for debugging
 
     @Override
     public String toString() {
